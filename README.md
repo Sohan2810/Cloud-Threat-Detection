@@ -28,7 +28,7 @@ This project transforms 14,400 raw GCP audit logs into directed event-transition
 
 ## Results
 
-The project showed strong empirical improvement after threshold tuning and post-detection filtering. The initial Isolation Forest baseline produced low precision, but precision-recall optimization improved the detection balance significantly. On the validation set, the final system achieved 99.85% accuracy, 90.38% precision, 94.00% recall, and 92.16% F1-score. After domain-based post-detection filtering, precision increased further while recall remained at 1.0000.
+The final testing showed a major improvement over the initial unsupervised baseline: Isolation Forest started at 0.4286 precision, but precision-recall threshold tuning raised performance to 0.7333 precision with 11 true positives, 0 false negatives, and 4 false positives; on the validation set it achieved 99.85% accuracy, 90.38% precision, 94.00% recall, and 92.16% F1-score, and after domain-based post-detection filtering, precision of the isolation forest detection increased to 0.7857, F1-score to 0.8800, and accuracy to 0.8000, with SHAP adding human-readable explanations.
 
 ## Why It Matters
 
